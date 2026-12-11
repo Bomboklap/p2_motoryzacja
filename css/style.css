@@ -1,0 +1,131 @@
+/* style.css - dostosowanie wyglądu Bootstrap 5 do kolorów z projektu P1
+   Plik jest dołączony PO Bootstrapie, więc jego reguły nadpisują style frameworka.
+   Tam, gdzie Bootstrap ma silniejsze reguły, użyto !important. */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+}
+
+h2, h3 {
+  color: #b71c1c;
+}
+
+a {
+  color: #b71c1c;
+}
+
+/* Navbar w kolorach z P1 */
+.navbar {
+  background-color: #212121 !important;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.navbar-brand img {
+  margin-right: 8px;
+}
+
+.navbar-dark .nav-link:hover,
+.navbar-dark .nav-link.active {
+  color: #ffffff !important;
+  background-color: #b71c1c;
+  border-radius: 4px;
+}
+
+.navbar-text {
+  color: #ffffff !important;
+}
+
+/* własny przycisk w kolorze strony */
+.btn-moto {
+  color: #ffffff !important;
+  background-color: #b71c1c !important;
+  border-color: #b71c1c !important;
+}
+
+.btn-moto:hover {
+  background-color: #212121 !important;
+  border-color: #212121 !important;
+}
+
+/* baner z obrazem tła (jak w P1) */
+.baner {
+  padding: 150px 20px;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 0 2px 6px #000000;
+  background-color: #444444;
+  background-image: url("../img/tlo.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
+
+.baner h2 {
+  color: #ffffff;
+  font-size: 40px;
+}
+
+/* ramka z ciekawostką */
+.ciekawostka {
+  background-color: #ffffff;
+  border-left: 5px solid #b71c1c;
+}
+
+/* karty - zdjęcia tej samej wysokości */
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* zdjęcia na stronie z przodem / tyłem auta */
+#auto {
+  max-height: 500px;
+}
+
+/* tabela - nagłówek w kolorze z P1 */
+.table thead th {
+  color: #ffffff;
+  background-color: #212121;
+}
+
+/* lista stylów na starcie ukryta - pokazuje ją jQuery (slideToggle) */
+#lista-stylow {
+  display: none;
+}
+
+/* formularz */
+form {
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+legend {
+  font-weight: bold;
+  color: #212121;
+}
+
+#komunikat {
+  font-weight: bold;
+  color: #b71c1c;
+}
+
+/* stopka */
+footer {
+  color: #ffffff;
+  background-color: #212121;
+}
+
+/* telefon */
+@media (max-width: 700px) {
+  .baner {
+    padding: 50px 20px;
+  }
+
+  .baner h2 {
+    font-size: 28px;
+  }
+}
