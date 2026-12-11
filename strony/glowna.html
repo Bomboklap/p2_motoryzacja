@@ -1,0 +1,69 @@
+<!-- podstrona: Strona główna (sama treść - nagłówek i stopka są w index.html) -->
+<section class="baner mb-4">
+  <h2>Moje hobby to motoryzacja</h2>
+  <p>Modyfikacje aut, które zmieniają ich charakter</p>
+</section>
+
+<div class="row g-4">
+  <!-- siatka Bootstrap: 8 kolumn na treść, 4 na ciekawostkę -->
+  <section class="col-lg-8">
+    <h2>O moim hobby</h2>
+    <p>
+      Moją pasją jest <strong>tuning</strong>, czyli modyfikowanie samochodów tak,
+      żeby wyglądały i jeździły inaczej niż seryjne. Najbardziej lubię auta, w których
+      widać <em>pomysł i pracę właściciela</em> – zdjęcia takich samochodów są w galerii.
+    </p>
+    <p>Co lubię w motoryzacji najbardziej:</p>
+    <ul>
+      <li>auta obniżone na nowych felgach,</li>
+      <li>nietypowe malowania i oklejenia,</li>
+      <li>zadbane silniki pod otwartą maską,</li>
+      <li>zloty i spotkania miłośników motoryzacji.</li>
+    </ul>
+  </section>
+
+  <!-- ciekawostki wczytywane z pliku dane/ciekawostki.txt (XMLHttpRequest) -->
+  <aside class="col-lg-4">
+    <div class="ciekawostka p-3">
+      <h3>Ciekawostka</h3>
+      <p id="ciekawostka" class="lupa">Kliknij „Wczytaj ciekawostki”, aby pobrać je z pliku.</p>
+      <button type="button" class="btn btn-moto" onclick="wczytajCiekawostki()">Wczytaj ciekawostki</button>
+      <button type="button" class="btn btn-moto" onclick="nastepnaCiekawostka()">Następna ciekawostka</button>
+    </div>
+  </aside>
+</div>
+
+<h2 class="mt-4">Najważniejsze tematy</h2>
+<!-- komponent Bootstrap Card w siatce: 3 kolumny na komputerze, 1 na telefonie -->
+<div class="row g-4">
+  <div class="col-md-4">
+    <article class="card h-100">
+      <img src="img/karta1.jpg" class="card-img-top" alt="Czerwony Mercedes-Benz 190E na obniżonym zawieszeniu">
+      <div class="card-body">
+        <h3 class="card-title">Tuning</h3>
+        <p class="card-text">Jakie są rodzaje modyfikacji i co dają.</p>
+        <a href="#" class="btn btn-moto" data-strona="tuning">Czytaj więcej</a>
+      </div>
+    </article>
+  </div>
+  <div class="col-md-4">
+    <article class="card h-100">
+      <img src="img/karta2.jpg" class="card-img-top" alt="Komora silnika z czerwonymi pokrywami zaworów">
+      <div class="card-body">
+        <h3 class="card-title">Style tuningu</h3>
+        <p class="card-text">JDM, stance, sleeper i inne kierunki modyfikacji.</p>
+        <a href="#" class="btn btn-moto" data-strona="style">Czytaj więcej</a>
+      </div>
+    </article>
+  </div>
+  <div class="col-md-4">
+    <article class="card h-100">
+      <img src="img/karta3.jpg" class="card-img-top" alt="Czarne BMW z poszerzonym nadwoziem">
+      <div class="card-body">
+        <h3 class="card-title">Galeria</h3>
+        <p class="card-text">Zdjęcia zmodyfikowanych aut, które mi się podobają.</p>
+        <a href="#" class="btn btn-moto" data-strona="galeria">Zobacz zdjęcia</a>
+      </div>
+    </article>
+  </div>
+</div>

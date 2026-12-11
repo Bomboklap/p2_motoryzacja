@@ -1,0 +1,7 @@
+[
+  { "rodzaj": "Wizualny", "przyklady": "felgi, spojlery, oklejenie, przyciemnione szyby", "wplyw": "wygląd auta" },
+  { "rodzaj": "Zawieszenie", "przyklady": "obniżenie, gwintowane amortyzatory, poduszki powietrzne", "wplyw": "wygląd i prowadzenie" },
+  { "rodzaj": "Mechaniczny", "przyklady": "układ wydechowy, filtr powietrza, turbosprężarka", "wplyw": "moc i dźwięk silnika" },
+  { "rodzaj": "Elektroniczny", "przyklady": "zmiana oprogramowania sterownika silnika (tzw. chiptuning)", "wplyw": "moc i moment obrotowy" },
+  { "rodzaj": "Wnętrze", "przyklady": "fotele kubełkowe, kierownica, nagłośnienie", "wplyw": "wygoda i wygląd wnętrza" }
+]

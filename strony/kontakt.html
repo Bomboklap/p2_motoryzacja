@@ -1,0 +1,82 @@
+<!-- podstrona: Kontakt -->
+<section>
+  <h2>Zapisz się na spotkanie miłośników tuningu</h2>
+  <p>Pola oznaczone gwiazdką (*) są wymagane.</p>
+
+  <form id="formularz" class="p-4" action="https://webdevbasics.net/scripts/demo.php" method="post">
+    <fieldset class="mb-4">
+      <legend>Dane kontaktowe</legend>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <label for="imie" class="form-label">Imię i nazwisko *</label>
+          <input type="text" id="imie" name="imie" class="form-control" required
+                 pattern="[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+ [A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+"
+                 title="Imię i nazwisko z wielkiej litery, np. Jan Kowalski">
+        </div>
+        <div class="col-md-4">
+          <label for="email" class="form-label">E-mail *</label>
+          <input type="email" id="email" name="email" class="form-control" required>
+        </div>
+        <div class="col-md-4">
+          <label for="telefon" class="form-label">Telefon (9 cyfr)</label>
+          <input type="tel" id="telefon" name="telefon" class="form-control" pattern="[0-9]{9}" title="9 cyfr bez spacji">
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="mb-4">
+      <legend>Samochód i termin</legend>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label for="marka" class="form-label">Marka samochodu *</label>
+          <select id="marka" name="marka" class="form-select" required>
+            <option value="">-- wybierz --</option>
+            <option value="bmw">BMW</option>
+            <option value="volkswagen">Volkswagen</option>
+            <option value="honda">Honda</option>
+            <option value="inna">Inna</option>
+          </select>
+        </div>
+        <div class="col-md-6">
+          <label for="rocznik" class="form-label">Rocznik *</label>
+          <input type="number" id="rocznik" name="rocznik" class="form-control" min="1900" max="2026" required>
+        </div>
+
+        <div class="col-12">
+          <p class="mb-1">Jak jedziesz? *</p>
+          <div class="form-check form-check-inline">
+            <input type="radio" id="swoim" name="dojazd" value="swoim" class="form-check-input" required>
+            <label for="swoim" class="form-check-label">swoim autem</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input type="radio" id="miejsce" name="dojazd" value="miejsce" class="form-check-input">
+            <label for="miejsce" class="form-check-label">szukam miejsca w aucie</label>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="data-od" class="form-label">Wyjazd od *</label>
+          <input type="date" id="data-od" name="data_od" class="form-control" required>
+        </div>
+        <div class="col-md-6">
+          <label for="data-do" class="form-label">Powrót do *</label>
+          <input type="date" id="data-do" name="data_do" class="form-control" required>
+        </div>
+        <p id="komunikat" class="col-12"></p>
+
+        <div class="col-12">
+          <label for="uwagi" class="form-label">Opisz swoje auto i modyfikacje</label>
+          <textarea id="uwagi" name="uwagi" rows="5" class="form-control"></textarea>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="form-check mb-3">
+      <input type="checkbox" id="zgoda" name="zgoda" value="tak" class="form-check-input" required>
+      <label for="zgoda" class="form-check-label">Zgadzam się na przetwarzanie danych *</label>
+    </div>
+
+    <button type="submit" class="btn btn-moto">Wyślij</button>
+    <button type="reset" class="btn btn-secondary">Anuluj</button>
+  </form>
+</section>
